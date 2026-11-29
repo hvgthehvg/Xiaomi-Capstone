@@ -1,0 +1,5 @@
+Model,Chosen threshold,Precision,Recall,F1,Test cost,Cost @0.5
+Logistic Regression (baseline),0.33,0.448,0.867,0.591,104,97
+Random Forest,0.31,0.41,0.917,0.567,104,118
+Gradient Boosting,0.1,0.37,0.9,0.524,122,156
+Random Forest (tuned),0.29,0.377,0.95,0.54,109,112
